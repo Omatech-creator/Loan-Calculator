@@ -1,0 +1,6 @@
+{
+  "name": "Loan Calculator",
+  "description": "An advanced credit and income tax advisor for India. Calculate loans with GST, fees, and leverage a complete Income Tax slab calculator (Old vs New Regime) with HRA and loan link benefits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
